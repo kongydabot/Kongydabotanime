@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            .iframe {
+                width: 100%;
+                height: 400px;
+                border: none;
+            }
+        </style>
+    </head>
+    <body>
+        <!-- 
+          The sandbox attribute locks down the iframe. 
+          - allow-scripts: Lets basic JavaScript run (needed for the site to function).
+          - allow-same-origin: Allows the page to load its own resources.
+          - Notice that 'allow-popups' is left out, which blocks new tabs/windows.
+        -->
+        <iframe 
+            src="https://aniwatchtv.ws" 
+            class="iframe"
+            sandbox="allow-scripts allow-same-origin">
+        </iframe>
+    </body>
+</html>
