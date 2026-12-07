@@ -2,20 +2,26 @@
 <html>
     <head>
         <style>
-            .iframe {
+            /* Reset body margins and hide scrollbars to ensure true full-screen layout */
+            html, body {
+                margin: 0;
+                padding: 0;
                 width: 100%;
-                height: 400px;
+                height: 100%;
+                overflow: hidden;
+                background-color: #000;
+            }
+
+            /* Style the iframe to fill 100% of the viewport width and height */
+            .iframe {
+                width: 100vw;
+                height: 100vh;
                 border: none;
+                display: block;
             }
         </style>
     </head>
     <body>
-        <!-- 
-          The sandbox attribute locks down the iframe. 
-          - allow-scripts: Lets basic JavaScript run (needed for the site to function).
-          - allow-same-origin: Allows the page to load its own resources.
-          - Notice that 'allow-popups' is left out, which blocks new tabs/windows.
-        -->
         <iframe 
             src="https://aniwatchtv.ws" 
             class="iframe"
